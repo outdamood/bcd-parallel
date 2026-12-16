@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.o
+*.exe
+*.out
+results/tests/4096/A.bin
